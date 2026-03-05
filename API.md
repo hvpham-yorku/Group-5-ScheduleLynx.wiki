@@ -16,11 +16,11 @@ The Task API allows users to create, retrieve, update, and delete personal tasks
 
 #### JSON Body Payload
 
-| Type   | Name           | Requirements | Acceptable Values/Formatting |
-| :---   | :---           | :---         | :---                         |
-| String | title          | @NotBlank    | Any                          |
-| String | dueDate        | @NotNull     | YYYY-MM-DD                   |
-| int    | estimatedHours | @Min(0)      | Zero or greater              |
-| String | difficulty     | @NotNull     | "LOW", "MEDIUM", "HIGH"      |  
+| Type   | Name           | Requirements | Acceptable Values/Formatting | Example       |
+| :---   | :---           | :---         | :---                         | :---          |
+| String | title          | @NotBlank    | Any                          | "Eat Cookies" |
+| String | dueDate        | @NotNull     | YYYY-MM-DD                   | "1985-10-26"  |
+| int    | estimatedHours | @Min(0)      | Zero or greater              | 5             |
+| String | difficulty     | @NotNull     | "LOW", "MEDIUM", "HIGH"      | "MEDIUM"      |
 
 Editor's Note: This needs to get fixed to EASY, MEDIUM, HARD.
