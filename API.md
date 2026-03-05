@@ -14,7 +14,7 @@ The Task API allows users to create, retrieve, update, and delete personal tasks
 | :---         | :---   | :---                                 | :--- | :---             |
 | `/api/tasks` | `POST` | `"Content-Type": "application/json"` | JSON | `201 Created`    |
 
-#### Body Payload
+#### JSON Body Payload
 
 | Type   | Name           | Requirements | Acceptable Values/Formatting |
 | :---   | :---           | :---         | :---                         |
