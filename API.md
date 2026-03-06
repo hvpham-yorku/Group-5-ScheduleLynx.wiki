@@ -6,7 +6,7 @@
 
 The Task API allows users to create, retrieve, update, and delete personal tasks. All routes are prefixed with `/api/tasks`
 
-## Creating a New Task
+## 🔵 Creating a New Task
 
 | URL          | Method | Header                               | Body | Success Response |
 | :---         | :---   | :---                                 | :--- | :---             |
@@ -23,7 +23,7 @@ The Task API allows users to create, retrieve, update, and delete personal tasks
 
 Editor's Note: This needs to get fixed to EASY, MEDIUM, HARD.
 
-## Updating/Overwriting an Existing Task
+## 🔵 Updating/Overwriting an Existing Task
 
 | URL               | Method | Header                               | Body | Success Response  |
 | :---              | :---   | :---                                 | :--- | :---              |
