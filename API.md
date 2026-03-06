@@ -33,7 +33,7 @@ Editor's Note: This needs to get fixed to EASY, MEDIUM, HARD.
 
 | Type   | Name           | Requirements | Acceptable Values/Formatting | Example       |
 | :---   | :---           | :---         | :---                         | :---          |
-| int    | id             | @Min(0)      | Zero or greater              | 2697          |
+| long   | id             | @Min(0)      | Zero or greater              | 2697          |
 | String | title          | @NotBlank    | Any                          | "Eat Cookies" |
 | String | dueDate        | @NotNull     | YYYY-MM-DD                   | "1985-10-26"  |
 | int    | estimatedHours | @Min(0)      | Zero or greater              | 5             |
