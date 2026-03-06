@@ -18,7 +18,7 @@ The Task API allows users to create, retrieve, update, and delete personal tasks
 | :---   | :---           | :---         | :---                         | :---          |
 | String | title          | @NotBlank    | Any                          | "Eat Cookies" |
 | String | dueDate        | @NotNull     | YYYY-MM-DD                   | "1985-10-26"  |
-| int    | estimatedHours | @Min(0)      | Zero or greater              | 5             |
+| number | estimatedHours | @Min(0)      | Zero or greater              | 5             |
 | String | difficulty     | @NotNull     | "LOW", "MEDIUM", "HIGH"      | "MEDIUM"      |
 
 Editor's Note: This needs to get fixed to EASY, MEDIUM, HARD.
@@ -33,10 +33,10 @@ Editor's Note: This needs to get fixed to EASY, MEDIUM, HARD.
 
 | Type   | Name           | Requirements | Acceptable Values/Formatting | Example       |
 | :---   | :---           | :---         | :---                         | :---          |
-| long   | id             | @Min(0)      | Zero or greater              | 2697          |
+| number | id             | @Min(0)      | Zero or greater              | 2697          |
 | String | title          | @NotBlank    | Any                          | "Eat Cookies" |
 | String | dueDate        | @NotNull     | YYYY-MM-DD                   | "1985-10-26"  |
-| int    | estimatedHours | @Min(0)      | Zero or greater              | 5             |
+| number | estimatedHours | @Min(0)      | Zero or greater              | 5             |
 | String | difficulty     | @NotNull     | "LOW", "MEDIUM", "HIGH"      | "MEDIUM"      |
 
 Be sure to pass the correct ID or else you may overwrite the wrong task!
