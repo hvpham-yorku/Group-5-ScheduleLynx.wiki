@@ -12,7 +12,7 @@ The Task API allows users to create, retrieve, update, and delete personal tasks
 | :---         | :---   | :---                                 | :--- | :---             |
 | `/api/tasks` | `POST` | `"Content-Type": "application/json"` | JSON | `201 Created`    |
 
-### JSON Body Payload
+##### JSON Body Payload
 
 | Type   | Name           | Requirements | Acceptable Values/Formatting | Example       |
 | :---   | :---           | :---         | :---                         | :---          |
@@ -29,7 +29,7 @@ Editor's Note: This needs to get fixed to EASY, MEDIUM, HARD.
 | :---              | :---   | :---                                 | :--- | :---              |
 | `/api/tasks/{id}` | `PUT`  | `"Content-Type": "application/json"` | JSON | `202 Accepted`    |
 
-### JSON Body Payload
+##### JSON Body Payload
 
 | Type   | Name           | Requirements | Acceptable Values/Formatting | Example       |
 | :---   | :---           | :---         | :---                         | :---          |
