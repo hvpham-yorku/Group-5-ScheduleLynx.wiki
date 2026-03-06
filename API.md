@@ -6,15 +6,13 @@
 
 The Task API allows users to create, retrieve, update, and delete personal tasks. All routes are prefixed with `/api/tasks`
 
-## Endpoints
-
-### Creating a New Task
+## Creating a New Task
 
 | URL          | Method | Header                               | Body | Success Response |
 | :---         | :---   | :---                                 | :--- | :---             |
 | `/api/tasks` | `POST` | `"Content-Type": "application/json"` | JSON | `201 Created`    |
 
-#### JSON Body Payload
+### JSON Body Payload
 
 | Type   | Name           | Requirements | Acceptable Values/Formatting | Example       |
 | :---   | :---           | :---         | :---                         | :---          |
@@ -25,13 +23,13 @@ The Task API allows users to create, retrieve, update, and delete personal tasks
 
 Editor's Note: This needs to get fixed to EASY, MEDIUM, HARD.
 
-### Updating an Existing Task
+## Updating an Existing Task
 
 | URL               | Method | Header                               | Body | Success Response  |
 | :---              | :---   | :---                                 | :--- | :---              |
 | `/api/tasks/{id}` | `PUT`  | `"Content-Type": "application/json"` | JSON | `202 Accepted`    |
 
-#### JSON Body Payload
+### JSON Body Payload
 
 | Type   | Name           | Requirements | Acceptable Values/Formatting | Example       |
 | :---   | :---           | :---         | :---                         | :---          |
