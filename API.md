@@ -21,8 +21,6 @@ The Task API allows users to create, retrieve, update, and delete personal tasks
 | number | estimatedHours | @Min(0)      | Zero or greater              | 5             |
 | String | difficulty     | @NotNull     | "LOW", "MEDIUM", "HIGH"      | "MEDIUM"      |
 
-Editor's Note: This needs to get fixed to EASY, MEDIUM, HARD.
-
 ## 🔵 Updating/Overwriting an Existing Task
 
 | URL               | Method | Header                               | Body | Success Response  |
